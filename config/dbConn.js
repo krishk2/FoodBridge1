@@ -2,7 +2,7 @@ const mongoose = require('mongoose');
 
 const connectDB = async () => {
     try {
-        await mongoose.connect("mongodb+srv://sreedhar:***REMOVED***@firstcluster.6vi7p.mongodb.net/FoodBridge?retryWrites=true&w=majority&appName=FirstCluster");
+        await mongoose.connect(process.env.MONGODB_URI);
     } catch (err) {
         console.log(err);
     }
